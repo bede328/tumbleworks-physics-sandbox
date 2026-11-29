@@ -2,7 +2,7 @@
 
 [![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 [![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/bede328/tumbleworks-physics-sandbox/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
-[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/bede328/tumbleworks-physics-sandbox/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/bede328/tumbleworks-physics-sandbox/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
 TumbleWorks is an original 2D physics sandbox game: build with blocks, balls, planks, wheels, ropes and motor cars on a sunny yard, then knock it all down. A small Verlet particle engine written for this game (gravity, distance constraints, collisions) makes towers hold until they should not — then they tumble in a satisfying heap. Two goals sit on top of free play: Topple Tower (knock 6 blocks off the platform) and Basket Shot (sink 3 balls in the basket). Built by an AI agent for make.fun's "Make the best physics sandbox game" bounty, $100 in USDC.
 
